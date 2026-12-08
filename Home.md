@@ -20,4 +20,4 @@
 
 ---
 
-<sub>📄 [Terms of Service & Privacy Policy](https://gist.github.com/voidexio/88d06c1f0508893723463d24c9286b1a)</sub>
+<sub>📄 [Terms of Service & Privacy Policy](https://github.com/voidexio/aetherys/blob/main/TERMS.md)</sub>
