@@ -10,6 +10,7 @@
 | 🚀 | [[Getting Started]] | Your first five minutes |
 | 📜 | [[Commands]] | Every slash command |
 | 🧺 | [[Activities]] | Forage, fish, farm and chop |
+| 💤 | [[Idle]] | Keep busy while you're away |
 | 🌲 | [[Locations]] | Where you can travel |
 | ⭐ | [[Skills and Levels]] | How you grow |
 | ⚡ | [[Energy]] | How energy works |
