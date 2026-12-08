@@ -7,6 +7,7 @@
 
 **Playing**
 - 🧺 [[Activities]]
+- 💤 [[Idle]]
 - 🌲 [[Locations]]
 - ⭐ [[Skills and Levels]]
 - ⚡ [[Energy]]
