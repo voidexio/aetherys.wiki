@@ -8,3 +8,5 @@ Each activity costs energy and gives character XP, skill XP, and a few random ro
 | 🪓 `/chop` | 10 | Whisperwood Grove | Stone Hatchet | Woodcutting | Oak Log, Twig, Tree Sap |
 
 Sometimes a roll finds nothing. Rewards are still being balanced and may change.
+
+All four can also be done while you're away. See [[Idle]].
