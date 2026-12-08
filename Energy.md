@@ -1,4 +1,5 @@
 - Max energy is **100**.
 - It refills by **1 every 3 minutes** (full in about 5 hours), even while you're offline.
+- Idle activities don't use energy. See [[Idle]].
 - `/daily` gives +25 energy (never above 100).
 - If you don't have enough, the bot tells you when you'll be ready.
