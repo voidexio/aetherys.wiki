@@ -18,4 +18,4 @@
 
 **Help**
 - ❓ [[FAQ]]
-- 📄 [Terms & Privacy](https://gist.github.com/voidexio/88d06c1f0508893723463d24c9286b1a)
+- 📄 [Terms & Privacy](https://github.com/voidexio/aetherys/blob/main/TERMS.md)
