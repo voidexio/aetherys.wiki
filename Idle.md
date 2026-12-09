@@ -12,7 +12,7 @@ Pick an activity and keep doing it while you're away. Come back later and collec
 
 ## How it works
 
-- You finish one **batch** every **30 minutes**.
+- You finish one **batch** every **30 minutes** (Tend the Farm: every **hour**).
 - Idle uses **no energy**.
 - Each batch gives the same items as the normal command, but only **half the XP** and **no Aether Shards**. Playing yourself is always better.
 - Leftover time carries over. Claim after 50 minutes and you get 1 batch, and the extra 20 minutes count toward the next one.
@@ -21,7 +21,7 @@ Pick an activity and keep doing it while you're away. Come back later and collec
 
 ## Time limit
 
-Time only adds up to a limit. After that it's lost, so check in and `/idle claim`.
+The limit grows with your level (the total of your skill levels, see [[Skills and Levels]]).
 
 | Character level | Limit |
 | --- | --- |
