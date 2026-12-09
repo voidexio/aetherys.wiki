@@ -23,15 +23,17 @@ Pick an activity and keep doing it while you're away. Come back later and collec
 
 Time only adds up to a limit. After that it's lost, so check in and `/idle claim`. The limit grows with your level (the total of your skill levels, see [[Skills and Levels]]).
 
-| Character level | Limit |
+| Level | Limit |
 | --- | --- |
-| 1 | 30 minutes |
-| 5 | 1 hour |
-| 10 | 2 hours |
-| 15 | 3 hours |
-| 20 | 4 hours |
-| 25 | 6 hours |
-| 30 | 8 hours |
+| 0 (start) | 30 minutes |
+| 6 | 1 hour |
+| 25 | 1½ hours |
+| 50 | 2 hours |
+| 100 | 3 hours |
+| 150 | 4 hours |
+| 200 | 5 hours |
+| 250 | 6 hours |
+| 300 | 8 hours |
 
 ## Rules still apply
 
