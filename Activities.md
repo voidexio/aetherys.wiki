@@ -7,6 +7,6 @@ Each activity costs energy and gives skill XP (2 for every point of energy) and 
 | 🌱 `/farm` | 20 | 40 | Anywhere | Level 6 | Farming | Turnip, Carrot, Strawberry, Pumpkin |
 | 🪓 `/chop` | 10 | 20 | Whisperwood Grove | Stone Hatchet | Woodcutting | Oak Log, Twig, Tree Sap |
 
-Sometimes a roll finds nothing. Rewards are still being balanced and may change.
+Sometimes a roll finds nothing. Item drops are still being balanced and may change.
 
 All four can also be done while you're away. See [[Idle]].
